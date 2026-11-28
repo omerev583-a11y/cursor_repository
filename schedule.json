@@ -1,88 +1,8 @@
 {
-  "generatedAt": "2026-11-28T03:03:28.000Z",
+  "generatedAt": "2026-11-28T17:52:56.000Z",
   "windowStart": "2026-11-27T00:00:00.000Z",
   "windowEnd": "2026-12-05T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-TNT-BKL-2026-11-28T00:30:00.000Z",
-      "home": "TNT",
-      "away": "BKL",
-      "dateTime": "2026-11-28T00:30:00.000Z",
-      "arenaTimeZone": "America/Toronto",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Scotiabank Arena",
-      "status": "live"
-    },
-    {
-      "id": "g-BTN-ATX-2026-11-28T01:00:00.000Z",
-      "home": "BTN",
-      "away": "ATX",
-      "dateTime": "2026-11-28T01:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "TD Garden",
-      "status": "live"
-    },
-    {
-      "id": "g-MPL-MPS-2026-11-28T01:30:00.000Z",
-      "home": "MPL",
-      "away": "MPS",
-      "dateTime": "2026-11-28T01:30:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Target Center",
-      "status": "live"
-    },
-    {
-      "id": "g-PXN-DLS-2026-11-28T02:00:00.000Z",
-      "home": "PXN",
-      "away": "DLS",
-      "dateTime": "2026-11-28T02:00:00.000Z",
-      "arenaTimeZone": "America/Phoenix",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Mortgage Matchup Center",
-      "status": "live"
-    },
-    {
-      "id": "g-SAT-LAG-2026-11-28T02:30:00.000Z",
-      "home": "SAT",
-      "away": "LAG",
-      "dateTime": "2026-11-28T02:30:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Frost Bank Center",
-      "status": "live"
-    },
-    {
-      "id": "g-SLC-DVR-2026-11-28T02:30:00.000Z",
-      "home": "SLC",
-      "away": "DVR",
-      "dateTime": "2026-11-28T02:30:00.000Z",
-      "arenaTimeZone": "America/Denver",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Delta Center",
-      "status": "live"
-    },
-    {
-      "id": "g-LAX-NOL-2026-11-28T02:30:00.000Z",
-      "home": "LAX",
-      "away": "NOL",
-      "dateTime": "2026-11-28T02:30:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Intuit Dome",
-      "status": "live"
-    },
-    {
-      "id": "g-PTL-SFR-2026-11-28T02:30:00.000Z",
-      "home": "PTL",
-      "away": "SFR",
-      "dateTime": "2026-11-28T02:30:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Moda Center",
-      "status": "live"
-    },
     {
       "id": "g-WDC-ORL-2026-11-28T22:00:00.000Z",
       "home": "WDC",
@@ -454,6 +374,26 @@
       "status": "scheduled"
     },
     {
+      "id": "g-ATX-IPS-2026-12-03T01:00:00.000Z",
+      "home": "ATX",
+      "away": "IPS",
+      "dateTime": "2026-12-03T01:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "State Farm Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SAT-TNT-2026-12-03T01:00:00.000Z",
+      "home": "SAT",
+      "away": "TNT",
+      "dateTime": "2026-12-03T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Frost Bank Center",
+      "status": "scheduled"
+    },
+    {
       "id": "g-PXN-SMT-2026-12-03T02:00:00.000Z",
       "home": "PXN",
       "away": "SMT",
@@ -474,16 +414,6 @@
       "status": "scheduled"
     },
     {
-      "id": "g-ATX-IPS-2026-12-04T00:00:00.000Z",
-      "home": "ATX",
-      "away": "IPS",
-      "dateTime": "2026-12-04T00:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "State Farm Arena",
-      "status": "scheduled"
-    },
-    {
       "id": "g-MMI-WDC-2026-12-04T00:30:00.000Z",
       "home": "MMI",
       "away": "WDC",
@@ -501,16 +431,6 @@
       "arenaTimeZone": "America/Chicago",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "United Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-SAT-TNT-2026-12-04T01:00:00.000Z",
-      "home": "SAT",
-      "away": "TNT",
-      "dateTime": "2026-12-04T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Frost Bank Center",
       "status": "scheduled"
     },
     {
