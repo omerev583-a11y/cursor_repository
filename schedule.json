@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:25:10.000Z",
+  "generatedAt": "2026-11-29T22:25:06.000Z",
   "windowStart": "2026-11-28T00:00:00.000Z",
   "windowEnd": "2026-12-06T00:00:00.000Z",
   "games": [
@@ -11,7 +11,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Rocket Arena",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-MPS-LAG-2026-11-29T21:00:00.000Z",
@@ -21,7 +21,7 @@
       "arenaTimeZone": "America/Chicago",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "FedExForum",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-SAT-BTN-2026-11-29T21:00:00.000Z",
@@ -31,7 +31,7 @@
       "arenaTimeZone": "America/Chicago",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Frost Bank Center",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-SLC-PXN-2026-11-29T22:00:00.000Z",
@@ -41,7 +41,7 @@
       "arenaTimeZone": "America/Denver",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Delta Center",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-DTR-ORL-2026-11-29T23:00:00.000Z",
