@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-05T02:45:00.000Z",
+  "generatedAt": "2026-12-05T18:32:58.000Z",
   "windowStart": "2026-12-04T00:00:00.000Z",
   "windowEnd": "2026-12-12T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-DLS-SAT-2026-12-05T02:30:00.000Z",
-      "home": "DLS",
-      "away": "SAT",
-      "dateTime": "2026-12-05T02:30:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "American Airlines Center",
-      "status": "scheduled"
-    },
     {
       "id": "g-DTR-BTN-2026-12-06T00:30:00.000Z",
       "home": "DTR",
