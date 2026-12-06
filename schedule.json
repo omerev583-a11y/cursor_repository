@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:25:29.000Z",
+  "generatedAt": "2026-12-06T22:34:59.000Z",
   "windowStart": "2026-12-05T00:00:00.000Z",
   "windowEnd": "2026-12-13T00:00:00.000Z",
   "games": [
@@ -11,7 +11,7 @@
       "arenaTimeZone": "America/Chicago",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Toyota Center (Houston)",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-SLC-MLK-2026-12-06T22:00:00.000Z",
@@ -21,7 +21,7 @@
       "arenaTimeZone": "America/Denver",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Delta Center",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-CLV-ORL-2026-12-06T23:00:00.000Z",
