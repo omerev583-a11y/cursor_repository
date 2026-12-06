@@ -1,28 +1,8 @@
 {
-  "generatedAt": "2026-12-06T02:01:51.000Z",
+  "generatedAt": "2026-12-06T18:25:29.000Z",
   "windowStart": "2026-12-05T00:00:00.000Z",
   "windowEnd": "2026-12-13T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-DTR-BTN-2026-12-06T00:30:00.000Z",
-      "home": "DTR",
-      "away": "BTN",
-      "dateTime": "2026-12-06T00:30:00.000Z",
-      "arenaTimeZone": "America/Detroit",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Little Caesars Arena",
-      "status": "live"
-    },
-    {
-      "id": "g-PTL-MPS-2026-12-06T03:00:00.000Z",
-      "home": "PTL",
-      "away": "MPS",
-      "dateTime": "2026-12-06T03:00:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Moda Center",
-      "status": "scheduled"
-    },
     {
       "id": "g-HST-PXN-2026-12-06T20:30:00.000Z",
       "home": "HST",
@@ -134,6 +114,26 @@
       "status": "scheduled"
     },
     {
+      "id": "g-ATX-BTN-2026-12-09T00:00:00.000Z",
+      "home": "ATX",
+      "away": "BTN",
+      "dateTime": "2026-12-09T00:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "State Farm Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-MPS-SAT-2026-12-09T02:30:00.000Z",
+      "home": "MPS",
+      "away": "SAT",
+      "dateTime": "2026-12-09T02:30:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "FedExForum",
+      "status": "scheduled"
+    },
+    {
       "id": "g-CHT-NYC-2026-12-11T00:00:00.000Z",
       "home": "CHT",
       "away": "NYC",
@@ -164,6 +164,16 @@
       "status": "scheduled"
     },
     {
+      "id": "g-PHD-DTR-2026-12-11T00:00:00.000Z",
+      "home": "PHD",
+      "away": "DTR",
+      "dateTime": "2026-12-11T00:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Xfinity Mobile Arena",
+      "status": "scheduled"
+    },
+    {
       "id": "g-BKL-NOL-2026-12-11T00:30:00.000Z",
       "home": "BKL",
       "away": "NOL",
@@ -191,6 +201,16 @@
       "arenaTimeZone": "America/Chicago",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Fiserv Forum",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-DLS-PTL-2026-12-11T01:00:00.000Z",
+      "home": "DLS",
+      "away": "PTL",
+      "dateTime": "2026-12-11T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "American Airlines Center",
       "status": "scheduled"
     },
     {
