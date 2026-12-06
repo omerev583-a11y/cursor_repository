@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T22:33:35.000Z",
-  "windowStart": "2026-12-04T00:00:00.000Z",
-  "windowEnd": "2026-12-12T00:00:00.000Z",
+  "generatedAt": "2026-12-06T02:01:51.000Z",
+  "windowStart": "2026-12-05T00:00:00.000Z",
+  "windowEnd": "2026-12-13T00:00:00.000Z",
   "games": [
     {
       "id": "g-DTR-BTN-2026-12-06T00:30:00.000Z",
@@ -11,7 +11,7 @@
       "arenaTimeZone": "America/Detroit",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Little Caesars Arena",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-PTL-MPS-2026-12-06T03:00:00.000Z",
@@ -241,6 +241,16 @@
       "arenaTimeZone": "America/Los_Angeles",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Intuit Dome",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-MPS-MLK-2026-12-12T22:00:00.000Z",
+      "home": "MPS",
+      "away": "MLK",
+      "dateTime": "2026-12-12T22:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "FedExForum",
       "status": "scheduled"
     }
   ]
