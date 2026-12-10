@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-09T05:17:34.000Z",
-  "windowStart": "2026-12-08T00:00:00.000Z",
-  "windowEnd": "2026-12-16T00:00:00.000Z",
+  "generatedAt": "2026-12-10T00:29:16.000Z",
+  "windowStart": "2026-12-09T00:00:00.000Z",
+  "windowEnd": "2026-12-17T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-MPS-SAT-2026-12-09T02:30:00.000Z",
-      "home": "MPS",
-      "away": "SAT",
-      "dateTime": "2026-12-09T02:30:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "FedExForum",
-      "status": "live"
-    },
     {
       "id": "g-CHT-NYC-2026-12-11T00:00:00.000Z",
       "home": "CHT",
@@ -141,6 +131,16 @@
       "arenaTimeZone": "America/Los_Angeles",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Intuit Dome",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-BTN-SAT-2026-12-12T01:00:00.000Z",
+      "home": "BTN",
+      "away": "SAT",
+      "dateTime": "2026-12-12T01:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Hinkle Fieldhouse",
       "status": "scheduled"
     },
     {
@@ -391,6 +391,26 @@
       "arenaTimeZone": "America/Los_Angeles",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "crypto.com Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-CLV-SAT-2026-12-16T01:00:00.000Z",
+      "home": "CLV",
+      "away": "SAT",
+      "dateTime": "2026-12-16T01:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Rocket Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-PTL-DVR-2026-12-16T04:00:00.000Z",
+      "home": "PTL",
+      "away": "DVR",
+      "dateTime": "2026-12-16T04:00:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Moda Center",
       "status": "scheduled"
     }
   ]
