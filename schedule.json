@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-12T02:58:50.000Z",
+  "generatedAt": "2026-12-12T07:58:33.000Z",
   "windowStart": "2026-12-11T00:00:00.000Z",
   "windowEnd": "2026-12-19T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-BTN-SAT-2026-12-12T01:00:00.000Z",
-      "home": "BTN",
-      "away": "SAT",
-      "dateTime": "2026-12-12T01:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Hinkle Fieldhouse",
-      "status": "live"
-    },
     {
       "id": "g-MPS-MLK-2026-12-12T22:00:00.000Z",
       "home": "MPS",
