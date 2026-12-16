@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-16T04:37:06.000Z",
+  "generatedAt": "2026-12-16T07:35:54.000Z",
   "windowStart": "2026-12-15T00:00:00.000Z",
   "windowEnd": "2026-12-23T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-PTL-DVR-2026-12-16T04:00:00.000Z",
-      "home": "PTL",
-      "away": "DVR",
-      "dateTime": "2026-12-16T04:00:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Moda Center",
-      "status": "live"
-    },
     {
       "id": "g-BTN-WDC-2026-12-17T00:00:00.000Z",
       "home": "BTN",
