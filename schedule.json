@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T20:16:03.000Z",
-  "windowStart": "2026-12-17T00:00:00.000Z",
-  "windowEnd": "2026-12-25T00:00:00.000Z",
+  "generatedAt": "2026-12-19T00:04:44.000Z",
+  "windowStart": "2026-12-18T00:00:00.000Z",
+  "windowEnd": "2026-12-26T00:00:00.000Z",
   "games": [
     {
       "id": "g-CHT-OKL-2026-12-19T00:00:00.000Z",
@@ -541,6 +541,36 @@
       "arenaTimeZone": "America/Los_Angeles",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Intuit Dome",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-NYC-SAT-2026-12-25T17:00:00.000Z",
+      "home": "NYC",
+      "away": "SAT",
+      "dateTime": "2026-12-25T17:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Madison Square Garden",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-BTN-MMI-2026-12-25T19:30:00.000Z",
+      "home": "BTN",
+      "away": "MMI",
+      "dateTime": "2026-12-25T19:30:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "TD Garden",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-LAG-PHD-2026-12-25T22:00:00.000Z",
+      "home": "LAG",
+      "away": "PHD",
+      "dateTime": "2026-12-25T22:00:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "crypto.com Arena",
       "status": "scheduled"
     }
   ]
