@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:28:23.000Z",
+  "generatedAt": "2026-12-19T23:42:29.000Z",
   "windowStart": "2026-12-18T00:00:00.000Z",
   "windowEnd": "2026-12-26T00:00:00.000Z",
   "games": [
@@ -11,7 +11,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Spectrum Center",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-ATX-ORL-2026-12-20T00:00:00.000Z",
