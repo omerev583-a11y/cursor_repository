@@ -1,48 +1,8 @@
 {
-  "generatedAt": "2026-12-19T23:42:29.000Z",
-  "windowStart": "2026-12-18T00:00:00.000Z",
-  "windowEnd": "2026-12-26T00:00:00.000Z",
+  "generatedAt": "2026-12-20T15:29:22.000Z",
+  "windowStart": "2026-12-19T00:00:00.000Z",
+  "windowEnd": "2026-12-27T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-CHT-PTL-2026-12-19T23:00:00.000Z",
-      "home": "CHT",
-      "away": "PTL",
-      "dateTime": "2026-12-19T23:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Spectrum Center",
-      "status": "live"
-    },
-    {
-      "id": "g-ATX-ORL-2026-12-20T00:00:00.000Z",
-      "home": "ATX",
-      "away": "ORL",
-      "dateTime": "2026-12-20T00:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "State Farm Arena",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-DLS-CGO-2026-12-20T01:00:00.000Z",
-      "home": "DLS",
-      "away": "CGO",
-      "dateTime": "2026-12-20T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "American Airlines Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-DVR-LAG-2026-12-20T02:00:00.000Z",
-      "home": "DVR",
-      "away": "LAG",
-      "dateTime": "2026-12-20T02:00:00.000Z",
-      "arenaTimeZone": "America/Denver",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Ball Arena",
-      "status": "scheduled"
-    },
     {
       "id": "g-BKL-WDC-2026-12-20T20:00:00.000Z",
       "home": "BKL",
@@ -451,6 +411,66 @@
       "arenaTimeZone": "America/Los_Angeles",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "crypto.com Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-MPL-OKL-2026-12-26T01:00:00.000Z",
+      "home": "MPL",
+      "away": "OKL",
+      "dateTime": "2026-12-26T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Target Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SFR-DVR-2026-12-26T03:30:00.000Z",
+      "home": "SFR",
+      "away": "DVR",
+      "dateTime": "2026-12-26T03:30:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Chase Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-WDC-PTL-2026-12-26T18:00:00.000Z",
+      "home": "WDC",
+      "away": "PTL",
+      "dateTime": "2026-12-26T18:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Capital One Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-ATX-CHT-2026-12-26T20:30:00.000Z",
+      "home": "ATX",
+      "away": "CHT",
+      "dateTime": "2026-12-26T20:30:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "State Farm Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SLC-IPS-2026-12-26T22:00:00.000Z",
+      "home": "SLC",
+      "away": "IPS",
+      "dateTime": "2026-12-26T22:00:00.000Z",
+      "arenaTimeZone": "America/Denver",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Delta Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-BKL-NOL-2026-12-26T23:00:00.000Z",
+      "home": "BKL",
+      "away": "NOL",
+      "dateTime": "2026-12-26T23:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Barclays Center",
       "status": "scheduled"
     }
   ]
