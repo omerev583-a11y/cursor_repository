@@ -1,38 +1,8 @@
 {
-  "generatedAt": "2026-12-20T19:44:02.000Z",
-  "windowStart": "2026-12-19T00:00:00.000Z",
-  "windowEnd": "2026-12-27T00:00:00.000Z",
+  "generatedAt": "2026-12-21T00:09:38.000Z",
+  "windowStart": "2026-12-20T00:00:00.000Z",
+  "windowEnd": "2026-12-28T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-BKL-WDC-2026-12-20T20:00:00.000Z",
-      "home": "BKL",
-      "away": "WDC",
-      "dateTime": "2026-12-20T20:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Barclays Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-TNT-HST-2026-12-20T20:30:00.000Z",
-      "home": "TNT",
-      "away": "HST",
-      "dateTime": "2026-12-20T20:30:00.000Z",
-      "arenaTimeZone": "America/Toronto",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Scotiabank Arena",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-MPS-PXN-2026-12-20T21:00:00.000Z",
-      "home": "MPS",
-      "away": "PXN",
-      "dateTime": "2026-12-20T21:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "FedExForum",
-      "status": "scheduled"
-    },
     {
       "id": "g-CLV-SLC-2026-12-20T23:00:00.000Z",
       "home": "CLV",
@@ -41,7 +11,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Rocket Arena",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-MMI-SMT-2026-12-20T23:00:00.000Z",
@@ -51,7 +21,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Kaseya Center",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-ATX-OKL-2026-12-21T00:00:00.000Z",
@@ -471,6 +441,106 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Barclays Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-ORL-TNT-2026-12-27T00:00:00.000Z",
+      "home": "ORL",
+      "away": "TNT",
+      "dateTime": "2026-12-27T00:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Kia Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-CGO-DTR-2026-12-27T01:00:00.000Z",
+      "home": "CGO",
+      "away": "DTR",
+      "dateTime": "2026-12-27T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "United Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-DLS-PXN-2026-12-27T01:00:00.000Z",
+      "home": "DLS",
+      "away": "PXN",
+      "dateTime": "2026-12-27T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "American Airlines Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-LAX-MPS-2026-12-27T03:30:00.000Z",
+      "home": "LAX",
+      "away": "MPS",
+      "dateTime": "2026-12-27T03:30:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Intuit Dome",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-HST-OKL-2026-12-27T20:30:00.000Z",
+      "home": "HST",
+      "away": "OKL",
+      "dateTime": "2026-12-27T20:30:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Toyota Center (Houston)",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-CLV-WDC-2026-12-27T23:00:00.000Z",
+      "home": "CLV",
+      "away": "WDC",
+      "dateTime": "2026-12-27T23:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Rocket Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-MMI-CHT-2026-12-27T23:00:00.000Z",
+      "home": "MMI",
+      "away": "CHT",
+      "dateTime": "2026-12-27T23:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Kaseya Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-NYC-BKL-2026-12-27T23:00:00.000Z",
+      "home": "NYC",
+      "away": "BKL",
+      "dateTime": "2026-12-27T23:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Madison Square Garden",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-ORL-MLK-2026-12-27T23:00:00.000Z",
+      "home": "ORL",
+      "away": "MLK",
+      "dateTime": "2026-12-27T23:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Kia Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SMT-SLC-2026-12-27T23:00:00.000Z",
+      "home": "SMT",
+      "away": "SLC",
+      "dateTime": "2026-12-27T23:00:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Golden 1 Center",
       "status": "scheduled"
     }
   ]
