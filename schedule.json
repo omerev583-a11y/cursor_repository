@@ -1,78 +1,8 @@
 {
-  "generatedAt": "2026-12-22T02:32:09.000Z",
+  "generatedAt": "2026-12-22T17:19:52.000Z",
   "windowStart": "2026-12-21T00:00:00.000Z",
   "windowEnd": "2026-12-29T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-BKL-PTL-2026-12-22T00:30:00.000Z",
-      "home": "BKL",
-      "away": "PTL",
-      "dateTime": "2026-12-22T00:30:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Barclays Center",
-      "status": "live"
-    },
-    {
-      "id": "g-MMI-CGO-2026-12-22T00:30:00.000Z",
-      "home": "MMI",
-      "away": "CGO",
-      "dateTime": "2026-12-22T00:30:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Kaseya Center",
-      "status": "live"
-    },
-    {
-      "id": "g-MPL-PXN-2026-12-22T01:00:00.000Z",
-      "home": "MPL",
-      "away": "PXN",
-      "dateTime": "2026-12-22T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Target Center",
-      "status": "live"
-    },
-    {
-      "id": "g-NOL-MPS-2026-12-22T01:00:00.000Z",
-      "home": "NOL",
-      "away": "MPS",
-      "dateTime": "2026-12-22T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Smoothie King Center",
-      "status": "live"
-    },
-    {
-      "id": "g-SAT-MLK-2026-12-22T01:00:00.000Z",
-      "home": "SAT",
-      "away": "MLK",
-      "dateTime": "2026-12-22T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Frost Bank Center",
-      "status": "live"
-    },
-    {
-      "id": "g-LAG-IPS-2026-12-22T03:00:00.000Z",
-      "home": "LAG",
-      "away": "IPS",
-      "dateTime": "2026-12-22T03:00:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "crypto.com Arena",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-LAX-DVR-2026-12-22T03:30:00.000Z",
-      "home": "LAX",
-      "away": "DVR",
-      "dateTime": "2026-12-22T03:30:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Intuit Dome",
-      "status": "scheduled"
-    },
     {
       "id": "g-WDC-TNT-2026-12-23T00:00:00.000Z",
       "home": "WDC",
