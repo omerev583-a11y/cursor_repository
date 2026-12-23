@@ -1,38 +1,8 @@
 {
-  "generatedAt": "2026-12-23T00:59:27.000Z",
+  "generatedAt": "2026-12-23T16:57:47.000Z",
   "windowStart": "2026-12-22T00:00:00.000Z",
   "windowEnd": "2026-12-30T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-WDC-TNT-2026-12-23T00:00:00.000Z",
-      "home": "WDC",
-      "away": "TNT",
-      "dateTime": "2026-12-23T00:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Capital One Arena",
-      "status": "live"
-    },
-    {
-      "id": "g-OKL-DTR-2026-12-23T01:00:00.000Z",
-      "home": "OKL",
-      "away": "DTR",
-      "dateTime": "2026-12-23T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Paycom Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-SFR-DLS-2026-12-23T03:30:00.000Z",
-      "home": "SFR",
-      "away": "DLS",
-      "dateTime": "2026-12-23T03:30:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Chase Center",
-      "status": "scheduled"
-    },
     {
       "id": "g-ATX-DTR-2026-12-24T00:00:00.000Z",
       "home": "ATX",
