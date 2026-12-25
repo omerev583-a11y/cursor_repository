@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T20:58:46.000Z",
-  "windowStart": "2026-12-23T00:00:00.000Z",
-  "windowEnd": "2026-12-31T00:00:00.000Z",
+  "generatedAt": "2026-12-25T01:03:08.000Z",
+  "windowStart": "2026-12-24T00:00:00.000Z",
+  "windowEnd": "2027-01-01T00:00:00.000Z",
   "games": [
     {
       "id": "g-NYC-SAT-2026-12-25T17:00:00.000Z",
@@ -381,6 +381,126 @@
       "arenaTimeZone": "America/Los_Angeles",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "crypto.com Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-DTR-NOL-2026-12-31T00:00:00.000Z",
+      "home": "DTR",
+      "away": "NOL",
+      "dateTime": "2026-12-31T00:00:00.000Z",
+      "arenaTimeZone": "America/Detroit",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Little Caesars Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-TNT-WDC-2026-12-31T00:30:00.000Z",
+      "home": "TNT",
+      "away": "WDC",
+      "dateTime": "2026-12-31T00:30:00.000Z",
+      "arenaTimeZone": "America/Toronto",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Scotiabank Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-CGO-BTN-2026-12-31T01:00:00.000Z",
+      "home": "CGO",
+      "away": "BTN",
+      "dateTime": "2026-12-31T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "United Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-PXN-PHD-2026-12-31T02:00:00.000Z",
+      "home": "PXN",
+      "away": "PHD",
+      "dateTime": "2026-12-31T02:00:00.000Z",
+      "arenaTimeZone": "America/Phoenix",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Mortgage Matchup Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SLC-NYC-2026-12-31T02:00:00.000Z",
+      "home": "SLC",
+      "away": "NYC",
+      "dateTime": "2026-12-31T02:00:00.000Z",
+      "arenaTimeZone": "America/Denver",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Delta Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SFR-HST-2026-12-31T03:00:00.000Z",
+      "home": "SFR",
+      "away": "HST",
+      "dateTime": "2026-12-31T03:00:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Chase Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-CHT-SAT-2026-12-31T18:00:00.000Z",
+      "home": "CHT",
+      "away": "SAT",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Spectrum Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-ATX-MLK-2026-12-31T20:00:00.000Z",
+      "home": "ATX",
+      "away": "MLK",
+      "dateTime": "2026-12-31T20:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "State Farm Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-CLV-LAX-2026-12-31T20:00:00.000Z",
+      "home": "CLV",
+      "away": "LAX",
+      "dateTime": "2026-12-31T20:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Rocket Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-IPS-ORL-2026-12-31T20:00:00.000Z",
+      "home": "IPS",
+      "away": "ORL",
+      "dateTime": "2026-12-31T20:00:00.000Z",
+      "arenaTimeZone": "America/Indiana/Indianapolis",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Gainbridge Fieldhouse",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-MPL-DVR-2026-12-31T21:00:00.000Z",
+      "home": "MPL",
+      "away": "DVR",
+      "dateTime": "2026-12-31T21:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Target Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-SMT-BKL-2026-12-31T23:00:00.000Z",
+      "home": "SMT",
+      "away": "BKL",
+      "dateTime": "2026-12-31T23:00:00.000Z",
+      "arenaTimeZone": "America/Los_Angeles",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Golden 1 Center",
       "status": "scheduled"
     }
   ]
