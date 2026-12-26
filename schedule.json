@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:58:24.000Z",
+  "generatedAt": "2026-12-26T19:52:38.000Z",
   "windowStart": "2026-12-25T00:00:00.000Z",
   "windowEnd": "2027-01-02T00:00:00.000Z",
   "games": [
@@ -11,7 +11,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Capital One Arena",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-ATX-CHT-2026-12-26T20:30:00.000Z",
