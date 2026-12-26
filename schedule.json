@@ -1,28 +1,8 @@
 {
-  "generatedAt": "2026-12-26T00:52:35.000Z",
+  "generatedAt": "2026-12-26T15:58:24.000Z",
   "windowStart": "2026-12-25T00:00:00.000Z",
   "windowEnd": "2027-01-02T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-MPL-OKL-2026-12-26T01:00:00.000Z",
-      "home": "MPL",
-      "away": "OKL",
-      "dateTime": "2026-12-26T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Target Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-SFR-DVR-2026-12-26T03:30:00.000Z",
-      "home": "SFR",
-      "away": "DVR",
-      "dateTime": "2026-12-26T03:30:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Chase Center",
-      "status": "scheduled"
-    },
     {
       "id": "g-WDC-PTL-2026-12-26T18:00:00.000Z",
       "home": "WDC",
