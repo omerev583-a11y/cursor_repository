@@ -1,68 +1,8 @@
 {
-  "generatedAt": "2026-12-27T00:20:27.000Z",
+  "generatedAt": "2026-12-27T16:44:58.000Z",
   "windowStart": "2026-12-26T00:00:00.000Z",
   "windowEnd": "2027-01-03T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-SLC-IPS-2026-12-26T22:00:00.000Z",
-      "home": "SLC",
-      "away": "IPS",
-      "dateTime": "2026-12-26T22:00:00.000Z",
-      "arenaTimeZone": "America/Denver",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Delta Center",
-      "status": "live"
-    },
-    {
-      "id": "g-BKL-NOL-2026-12-26T23:00:00.000Z",
-      "home": "BKL",
-      "away": "NOL",
-      "dateTime": "2026-12-26T23:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Barclays Center",
-      "status": "live"
-    },
-    {
-      "id": "g-ORL-TNT-2026-12-27T00:00:00.000Z",
-      "home": "ORL",
-      "away": "TNT",
-      "dateTime": "2026-12-27T00:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Kia Center",
-      "status": "live"
-    },
-    {
-      "id": "g-CGO-DTR-2026-12-27T01:00:00.000Z",
-      "home": "CGO",
-      "away": "DTR",
-      "dateTime": "2026-12-27T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "United Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-DLS-PXN-2026-12-27T01:00:00.000Z",
-      "home": "DLS",
-      "away": "PXN",
-      "dateTime": "2026-12-27T01:00:00.000Z",
-      "arenaTimeZone": "America/Chicago",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "American Airlines Center",
-      "status": "scheduled"
-    },
-    {
-      "id": "g-LAX-MPS-2026-12-27T03:30:00.000Z",
-      "home": "LAX",
-      "away": "MPS",
-      "dateTime": "2026-12-27T03:30:00.000Z",
-      "arenaTimeZone": "America/Los_Angeles",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Intuit Dome",
-      "status": "scheduled"
-    },
     {
       "id": "g-HST-OKL-2026-12-27T20:30:00.000Z",
       "home": "HST",
