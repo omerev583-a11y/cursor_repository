@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T20:30:00.000Z",
-  "windowStart": "2026-12-27T00:00:00.000Z",
-  "windowEnd": "2027-01-04T00:00:00.000Z",
+  "generatedAt": "2026-12-29T00:23:48.000Z",
+  "windowStart": "2026-12-28T00:00:00.000Z",
+  "windowEnd": "2027-01-05T00:00:00.000Z",
   "games": [
     {
       "id": "g-TNT-NOL-2026-12-29T00:30:00.000Z",
@@ -471,6 +471,56 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Kia Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-TNT-LAG-2027-01-04T00:00:00.000Z",
+      "home": "TNT",
+      "away": "LAG",
+      "dateTime": "2027-01-04T00:00:00.000Z",
+      "arenaTimeZone": "America/Toronto",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Scotiabank Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-WDC-LAX-2027-01-04T00:00:00.000Z",
+      "home": "WDC",
+      "away": "LAX",
+      "dateTime": "2027-01-04T00:00:00.000Z",
+      "arenaTimeZone": "America/New_York",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Capital One Arena",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-HST-CLV-2027-01-04T00:00:00.000Z",
+      "home": "HST",
+      "away": "CLV",
+      "dateTime": "2027-01-04T00:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Toyota Center (Houston)",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-MPL-SAT-2027-01-04T00:00:00.000Z",
+      "home": "MPL",
+      "away": "SAT",
+      "dateTime": "2027-01-04T00:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Target Center",
+      "status": "scheduled"
+    },
+    {
+      "id": "g-OKL-SMT-2027-01-04T01:00:00.000Z",
+      "home": "OKL",
+      "away": "SMT",
+      "dateTime": "2027-01-04T01:00:00.000Z",
+      "arenaTimeZone": "America/Chicago",
+      "competition": "NBA REGULAR SEASON 2026-27",
+      "venue": "Paycom Center",
       "status": "scheduled"
     }
   ]
