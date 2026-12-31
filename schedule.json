@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-31T17:38:43.000Z",
+  "generatedAt": "2026-12-31T21:40:45.000Z",
   "windowStart": "2026-12-30T00:00:00.000Z",
   "windowEnd": "2027-01-07T00:00:00.000Z",
   "games": [
-    {
-      "id": "g-CHT-SAT-2026-12-31T18:00:00.000Z",
-      "home": "CHT",
-      "away": "SAT",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "arenaTimeZone": "America/New_York",
-      "competition": "NBA REGULAR SEASON 2026-27",
-      "venue": "Spectrum Center",
-      "status": "scheduled"
-    },
     {
       "id": "g-ATX-MLK-2026-12-31T20:00:00.000Z",
       "home": "ATX",
@@ -21,7 +11,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "State Farm Arena",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-CLV-LAX-2026-12-31T20:00:00.000Z",
@@ -31,7 +21,7 @@
       "arenaTimeZone": "America/New_York",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Rocket Arena",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-IPS-ORL-2026-12-31T20:00:00.000Z",
@@ -41,7 +31,7 @@
       "arenaTimeZone": "America/Indiana/Indianapolis",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Gainbridge Fieldhouse",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-MPL-DVR-2026-12-31T21:00:00.000Z",
@@ -51,7 +41,7 @@
       "arenaTimeZone": "America/Chicago",
       "competition": "NBA REGULAR SEASON 2026-27",
       "venue": "Target Center",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "g-SMT-BKL-2026-12-31T23:00:00.000Z",
